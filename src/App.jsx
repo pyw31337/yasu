@@ -450,7 +450,7 @@ export default function App() {
 
         <div className="hero-lobby">
           <h1 className="hero-title text-gold" style={{ fontSize: '3.6rem' }}>👑 전설의 월가 투신</h1>
-          <p className="hero-subtitle">1980년부터 2026년까지 50년 대한민국 격동의 증시를 정복했습니다!</p>
+          <p className="hero-subtitle">1980년부터 2026년까지 46년 대한민국 격동의 증시를 정복했습니다!</p>
 
           <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '1.5rem' }}>
             <img 
